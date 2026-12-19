@@ -13,7 +13,7 @@
 
 <div>
  
-This is a custom pop up app to illustrate the easier implementation of popup modal windows. More functionalities to be added later.
+This is a custom pop up app to illustrate the easier implementation of popup modal windows. More functionalities to be added soon.
 
 </div>
 
